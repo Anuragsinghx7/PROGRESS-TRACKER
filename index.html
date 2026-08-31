@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css?family=Roboto:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <script src="script.js" defer></script>
+    <title>PROGRESS TRACKER</title>
+  </head>
+  <body>
+    <nav>
+      <div class="profile"></div>
+      <h1>PROGRESS TRACKER</h1>
+      <div class="add-task">
+        <i class="fa-solid fa-plus"></i>
+      </div>
+    </nav>
+    <div class="popup">
+      <form class="form" id="form">
+        <label for="description">Description</label>
+        <input type="text" id="description" placeholder="Gym..." />
+        <div class="form-btn">
+          <button type="button" id="cancel-btn">Cancel</button>
+          <button type="submit" id="submit-btn">Submit</button>
+        </div>
+      </form>
+    </div>
+
+    <div class="container">
+      <div class="dashboard">
+        <h5>DASHBOARD</h5>
+      </div>
+      <div class="calender">
+        <h1 id="month-year">OCTOBER 2024</h1>
+        <div class="week-container">
+          <ul class="week-days">
+            <li id="Su">Su</li>
+            <li id="Mo">Mo</li>
+            <li id="Tu">Tu</li>
+            <li id="We">We</li>
+            <li id="Th">Th</li>
+            <li id="Fr">Fr</li>
+            <li id="Sa">Sa</li>
+          </ul>
+        </div>
+        <div class="days-container">
+          <ul class="days">
+            <li id="1"></li>
+            <li id="2"></li>
+            <li id="3"></li>
+            <li id="4"></li>
+            <li id="5"></li>
+            <li id="6"></li>
+            <li id="7"></li>
+            <li id="8"></li>
+            <li id="9"></li>
+            <li id="10"></li>
+            <li 10="11"></li>
+            <li id="12"></li>
+            <li id="13"></li>
+            <li id="14"></li>
+            <li id="15"></li>
+            <li id="16"></li>
+            <li id="17"></li>
+            <li id="18"></li>
+            <li id="19"></li>
+            <li id="20"></li>
+            <li id="21"></li>
+            <li id="22"></li>
+            <li id="23"></li>
+            <li id="24"></li>
+            <li id="25"></li>
+            <li id="26"></li>
+            <li id="27"></li>
+            <li id="28"></li>
+            <li id="29"></li>
+            <li id="30"></li>
+            <li id="31"></li>
+            <li id="32"></li>
+            <li id="33"></li>
+            <li id="34"></li>
+            <li id="35"></li>
+            <li id="36"></li>
+            <li id="37"></li>
+            <li id="38"></li>
+            <li id="39"></li>
+            <li id="40"></li>
+            <li id="41"></li>
+          </ul>
+        </div>
+      </div>
+      <div class="task-list">
+        <div class="header">
+          <h5 class="pending active">PENDING</h5>
+          <h5 class="completed">COMPLETED</h5>
+        </div>
+
+        <ul class="tasks"></ul>
+        <ul class="completed-tasks"></ul>
+        <div class="lock-btn">UNLOCK</div>
+      </div>
+    </div>
+  </body>
+</html>
