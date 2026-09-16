@@ -3,43 +3,90 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
     <link rel="stylesheet" href="style.css" />
+
     <link
-      href="https://fonts.googleapis.com/css?family=Roboto:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic"
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
+
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
     />
+
     <script src="script.js" defer></script>
+
     <title>PROGRESS TRACKER</title>
   </head>
+
   <body>
+    <!-- NAVBAR -->
     <nav>
       <div class="profile"></div>
+
       <h1>PROGRESS TRACKER</h1>
+
       <div class="add-task">
         <i class="fa-solid fa-plus"></i>
       </div>
     </nav>
+
+    <!-- ADD TASK POPUP -->
     <div class="popup">
       <form class="form" id="form">
+        <div class="popup-header">
+          <h2>Add Task</h2>
+          <p>Create a task for today</p>
+        </div>
+
         <label for="description">Description</label>
-        <input type="text" id="description" placeholder="Gym..." />
+
+        <input
+          type="text"
+          id="description"
+          placeholder="e.g. Gym, Study Java..."
+          autocomplete="off"
+        />
+
         <div class="form-btn">
           <button type="button" id="cancel-btn">Cancel</button>
-          <button type="submit" id="submit-btn">Submit</button>
+          <button type="submit" id="submit-btn">Add Task</button>
         </div>
       </form>
     </div>
 
+    <!-- MAIN CONTAINER -->
     <div class="container">
+      <!-- DASHBOARD -->
       <div class="dashboard">
-        <h5>DASHBOARD</h5>
+        <div class="dashboard-content">
+          <span class="section-label">YOUR</span>
+          <h5>DASHBOARD</h5>
+
+          <div class="dashboard-line"></div>
+
+          <p>
+            Stay consistent.<br />
+            Build your progress.
+          </p>
+        </div>
       </div>
+
+      <!-- CALENDAR -->
       <div class="calender">
-        <h1 id="month-year">OCTOBER 2024</h1>
+        <div class="calendar-header">
+          <div>
+            <span class="section-label">PROGRESS</span>
+            <h1 id="month-year">OCTOBER 2024</h1>
+          </div>
+
+          <div class="calendar-icon">
+            <i class="fa-regular fa-calendar"></i>
+          </div>
+        </div>
+
         <div class="week-container">
           <ul class="week-days">
             <li id="Su">Su</li>
@@ -51,6 +98,7 @@
             <li id="Sa">Sa</li>
           </ul>
         </div>
+
         <div class="days-container">
           <ul class="days">
             <li id="1"></li>
@@ -63,7 +111,7 @@
             <li id="8"></li>
             <li id="9"></li>
             <li id="10"></li>
-            <li 10="11"></li>
+            <li id="11"></li>
             <li id="12"></li>
             <li id="13"></li>
             <li id="14"></li>
@@ -97,14 +145,23 @@
           </ul>
         </div>
       </div>
+
+      <!-- TASK LIST -->
       <div class="task-list">
+        <div class="task-heading">
+          <span class="section-label">TODAY</span>
+          <h2>Tasks</h2>
+        </div>
+
         <div class="header">
           <h5 class="pending active">PENDING</h5>
           <h5 class="completed">COMPLETED</h5>
         </div>
 
         <ul class="tasks"></ul>
+
         <ul class="completed-tasks"></ul>
+
         <div class="lock-btn">UNLOCK</div>
       </div>
     </div>
